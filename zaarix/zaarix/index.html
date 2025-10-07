@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Story+Script&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <!--This is our navigation-->
+      <div
+        id="nav-bar-container"
+        class="flex justify-between items-center py-2 px-4"
+      >
+        <div>
+          <p class="font-lg white bold logo">Logo</p>
+        </div>
+        <nav id="nav-bar" class="flex gap-1">
+          <a
+            id="nav-link1"
+            class="white underline-none px-4 py-1"
+            href="index.html"
+            >Home</a
+          >
+          <a
+            id="nav-link2"
+            class="white underline-none px-4 py-1"
+            href="#webdev"
+            >Web Dev</a
+          >
+          <a id="nav-link3" class="white underline-none px-4 py-1" href="#plans"
+            >Plans</a
+          >
+          <a id="nav-link4" class="white underline-none px-4 py-1" href="#team"
+            >Team</a
+          >
+          <a
+            id="nav-link5"
+            class="white underline-none px-4 py-1"
+            href="#contact"
+            >Contact</a
+          >
+        </nav>
+      </div>
+
+      <!--This is our pc section-->
+      <div class="mobile-heading-container">
+        <h1 class="font-xxl white center mt-10" id="website-title">
+          Web Development
+        </h1>
+      </div>
+      <div class="flex justify-center">
+        <div class="flex justify-around items-center w-80 gap-3">
+          <div class="display-none-lg">
+            <h2 class="white text-right animation-heading-left">
+              What can we offer you?
+            </h2>
+            <p class="white text-right mt-2">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum
+              asperiores fugiat id accusamus praesentium cum eligendi numquam
+              voluptates nesciunt impedit!
+            </p>
+          </div>
+          <img src="img/laptop.png" alt="laptop" class="laptop" />
+          <div class="display-none-lg">
+            <h2 class="white animation-heading-right">
+              What can we offer you?
+            </h2>
+            <p class="white mt-2">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum
+              asperiores fugiat id accusamus praesentium cum eligendi numquam
+              voluptates nesciunt impedit!
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!--This is socials icon section-->
+      <div class="icon-container flex gap-1" id="webdev">
+        <a href="">
+          <img
+            src="img/instagram-svgrepo-com.svg"
+            alt="instagram"
+            class="icon"
+          />
+        </a>
+        <a href="">
+          <img src="img/youtube-svgrepo-com.svg" alt="youtube" class="icon" />
+        </a>
+        <a href="">
+          <img src="img/discord-svgrepo-com.svg" alt="discord" class="icon" />
+        </a>
+      </div>
+    </header>
+    <main>
+      <div class="padding-section">
+        <h2 class="font-lg center">What you get</h2>
+        <div class="flex justify-center mt-8">
+          <div class="modal-container grid grid-auto gap-3 w-80">
+            <!--Modal-->
+            <div class="modal flex flex-column items-center center">
+              <img src="img/responsive.svg" alt="" class="svg-icon" />
+              <h3 class="mt-4 font-md">Responsive Design</h3>
+              <p class="mt-1">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Veritatis delectus dignissimos in possimus earum dolorum quas
+                voluptate minus beatae numquam tempora, alias, natus aliquam
+                fugit quis exercitationem! Nobis, soluta voluptatum.
+              </p>
+            </div>
+
+            <!--Modal-->
+            <div class="modal flex flex-column items-center center">
+              <img src="img/rocket.svg" alt="" class="svg-icon" />
+              <h3 class="mt-4 font-md">Performance</h3>
+              <p class="mt-1">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Veritatis delectus dignissimos in possimus earum dolorum quas
+                voluptate minus beatae numquam tempora, alias, natus aliquam
+                fugit quis exercitationem! Nobis, soluta voluptatum.
+              </p>
+            </div>
+
+            <!--Modal-->
+            <div class="modal flex flex-column items-center center">
+              <img src="img/seo.svg" alt="" class="svg-icon" />
+              <h3 class="mt-4 font-md">SEO</h3>
+              <p class="mt-1">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Veritatis delectus dignissimos in possimus earum dolorum quas
+                voluptate minus beatae numquam tempora, alias, natus aliquam
+                fugit quis exercitationem! Nobis, soluta voluptatum.
+              </p>
+            </div>
+
+            <!--Modal-->
+            <div class="modal flex flex-column items-center center">
+              <img src="img/performance.svg" alt="" class="svg-icon" />
+              <h3 class="mt-4 font-md">Cheap Prices</h3>
+              <p class="mt-1">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Veritatis delectus dignissimos in possimus earum dolorum quas
+                voluptate minus beatae numquam tempora, alias, natus aliquam
+                fugit quis exercitationem! Nobis, soluta voluptatum.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!--Card Section-->
+      <section class="padding-section card-section-container" id="plans">
+        <h2 class="font-lg center white">Our Plans</h2>
+        <div class="flex justify-center mt-8">
+          <div class="grid grid-auto w-80 gap-3">
+            <div class="card">
+              <div class="inner">
+                <div class="front">
+                  <h3 class="white font-lg">Basic Plan</h3>
+                  <p class="white mt-2">
+                    A simple start for individuals or small projects. Everything
+                    you need to get your site online quickly.
+                  </p>
+                  <p class="badge-white mt-1">$99.99</p>
+                </div>
+                <div class="back">
+                  <h3 class="white">What do you get?</h3>
+                  <p class="white">
+                    Includes one-page layout, mobile-friendly design, and
+                    essential SEO setup to help people find you.
+                  </p>
+                  <p class="badge-white mt-1">$99.99</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="inner">
+                <div class="front">
+                  <h3 class="white font-lg">Standard Plan</h3>
+                  <p class="white mt-2">
+                    A simple start for individuals or small projects. Everything
+                    you need to get your site online quickly.
+                  </p>
+                  <p class="badge-white mt-1">$299.99</p>
+                </div>
+                <div class="back">
+                  <h3 class="white">What do you get?</h3>
+                  <p class="white">
+                    Includes one-page layout, mobile-friendly design, and
+                    essential SEO setup to help people find you.
+                  </p>
+                  <p class="badge-white mt-1">$299.99</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="inner">
+                <div class="front">
+                  <h3 class="white font-lg">Premium Plan</h3>
+                  <p class="white mt-2">
+                    A simple start for individuals or small projects. Everything
+                    you need to get your site online quickly.
+                  </p>
+                  <p class="badge-white mt-1">$599.99</p>
+                </div>
+                <div class="back">
+                  <h3 class="white">What do you get?</h3>
+                  <p class="white">
+                    Includes one-page layout, mobile-friendly design, and
+                    essential SEO setup to help people find you.
+                  </p>
+                  <p class="badge-white mt-1">$599.99</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="inner">
+                <div class="front">
+                  <h3 class="white font-lg">Pro Plan</h3>
+                  <p class="white mt-2">
+                    A simple start for individuals or small projects. Everything
+                    you need to get your site online quickly.
+                  </p>
+                  <p class="badge-white mt-1">$999.99</p>
+                </div>
+                <div class="back">
+                  <h3 class="white">What do you get?</h3>
+                  <p class="white">
+                    Includes one-page layout, mobile-friendly design, and
+                    essential SEO setup to help people find you.
+                  </p>
+                  <p class="badge-white mt-1">$999.99</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--Teams-->
+      <section class="padding-section" id="team">
+        <h2 class="font-lg center">Our Team</h2>
+
+        <div class="flex justify-center">
+          <div class="grid grid-auto gap-3 mt-8 w-80">
+            <div class="team-member flex flex-column items-center">
+              <img src="img/profile1.jpg" alt="" class="circle profile" />
+              <h3 class="font-md mt-1">Katrin Whatever</h3>
+              <p class="font-sm">Head CEO</p>
+            </div>
+
+            <div class="team-member flex flex-column items-center">
+              <img src="img/profile2.jpg" alt="" class="circle profile" />
+              <h3 class="font-md mt-1">Max Big</h3>
+              <p class="font-sm">Designer</p>
+            </div>
+
+            <div class="team-member flex flex-column items-center">
+              <img src="img/profile3.jpg" alt="" class="circle profile" />
+              <h3 class="font-md mt-1">Brian Chad</h3>
+              <p class="font-sm">Burger Maker</p>
+            </div>
+
+            <div class="team-member flex flex-column items-center">
+              <img src="img/profile4.jpg" alt="" class="circle profile" />
+              <h3 class="font-md mt-1">What Ever</h3>
+              <p class="font-sm">Sprinter</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-form-section padding-section" id="contact">
+        <div class="flex justify-center">
+          <form action="" class="form-container flex flex-column gap-1">
+            <h2 class="font-lg white">Contact Us</h2>
+            <input type="text" name="name" id="name" placeholder="Name" />
+            <input type="text" name="topic" id="topic" placeholder="Topic" />
+            <textarea
+              name="message"
+              id="message"
+              placeholder="Send us a message..."
+            ></textarea>
+            <button class="btn-white" type="submit">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="padding-footer">
+      <div class="flex justify-center">
+        <div class="flex justify-around w-80">
+          <div class="flex flex-column center gap-1 footer-display-none">
+            <a class="white underline-none" href="">Home</a>
+            <a class="white underline-none" href="">About</a>
+            <a class="white underline-none" href="">Contact</a>
+            <a class="white underline-none" href="">Mission</a>
+            <a class="white underline-none" href="">Team</a>
+          </div>
+
+          <div class="flex flex-column center gap-1">
+            <a class="white underline-none" href="">Web Development</a>
+            <a class="white underline-none" href="">App Development</a>
+            <a class="white underline-none" href="">Why us?</a>
+            <a class="white underline-none" href="">Our partners</a>
+            <a class="white underline-none" href="">Materials</a>
+          </div>
+
+          <div class="flex flex-column center gap-1 footer-display-none">
+            <a class="white underline-none" href="">Write Us</a>
+            <a class="white underline-none" href="">Sponsoring</a>
+            <a class="white underline-none" href="">Whatever</a>
+            <a class="white underline-none" href="">Check this out</a>
+            <a class="white underline-none" href="">We don't know</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
